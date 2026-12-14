@@ -11,6 +11,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Fraunces:opsz,wght@9..144,600;9..144,700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
 
   <link rel="stylesheet" href="style.css">
 </head>
@@ -26,17 +27,102 @@
         <li><a href="index.html" aria-current="page">Strona główna</a></li>
         <li><a href="ogloszenia.html">Ogłoszenia</a></li>
         <li><a href="poradnik.html">Poradnik</a></li>
+        <li><a href="index.html#o-nas">O nas</a></li>
       </ul>
     </nav>
     <a href="dodaj.html" class="btn-main">+ Dodaj roślinkę</a>
   </header>
 
   <main id="glowna-tresc">
-    <h1>Widzisz roślinkę na śmietniku? Daj jej drugie życie!</h1>
-    <p>Znalazłeś roślinę przy kontenerze albo chcesz ją oddać bo zmieniasz wystrój w domu? Nieprzejmuj się!</p>
-    <p>dajdoniczke.pl to miejsce gdzie możesz bezproblemowo dać jej drugie życie.</p>
-  </main>
+  <section class="hero">
+    <div class="row align-items-center g-5">
 
+      <div class="col-12 col-lg-6">
+        <h1>Widzisz roślinkę na śmietniku? Daj jej drugie życie!</h1>
+        <p>Znalazłeś roślinę przy kontenerze albo chcesz ją oddać, bo zmieniasz wystrój w domu? Nie przejmuj się!</p>
+        <p>dajdoniczke.pl to miejsce, gdzie możesz bezproblemowo dać jej drugie życie.</p>
+        <div class="hero-buttons">
+          <a href="ogloszenia.html" class="btn-main">Przeglądaj ogłoszenia</a>
+          <a href="poradnik.html" class="btn-outline">Jak się opiekować?</a>
+          <a href="#o-nas" class="btn-outline">O nas</a>
+        </div>
+      </div>
+
+      <div class="col-12 col-lg-6">
+        <img class="hero-img img-fluid" src="img/home_page_plants.png" alt="Kwiatek">
+      </div>
+
+    </div>
+  </section>
+
+  <section class="how" aria-labelledby="how-title">
+  <h2 id="how-title">Jak to działa?</h2>
+
+  <div class="row g-4">
+    <div class="col-12 col-md-4">
+      <article class="step">
+        <span class="step-num" aria-hidden="true">1</span>
+        <h3>Znajdź lub oddaj</h3>
+        <p>Zobacz roślinkę przy śmietniku albo taką, której już nie chcesz.</p>
+      </article>
+    </div>
+
+    <div class="col-12 col-md-4">
+      <article class="step">
+        <span class="step-num" aria-hidden="true">2</span>
+        <h3>Dodaj ogłoszenie</h3>
+        <p>Zdjęcie, lokalizacja i krótki opis. Gotowe w minutę.</p>
+      </article>
+    </div>
+
+    <div class="col-12 col-md-4">
+      <article class="step">
+        <span class="step-num" aria-hidden="true">3</span>
+        <h3>Roślina ma dom</h3>
+        <p>Ktoś pisze „Chcę ją!” i odbiera zielonego lokatora.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="opinions" aria-labelledby="opinions-title">
+  <h2 id="opinions-title">Co mówią użytkownicy</h2>
+
+  <div class="opinions-grid">
+    <figure class="opinion">
+      <blockquote>
+        <p>Fikus z Alei Mickiewicza przeżył u mnie już pół roku i ma nowy liść. Dzięki, dajdoniczke!</p>
+      </blockquote>
+      <figcaption>Ola, Krowodrza</figcaption>
+    </figure>
+
+    <figure class="opinion">
+      <blockquote>
+        <p>Wyciągnęłam monsterę spod bloku na Ruczaju, a teraz zajmuje pół salonu.</p>
+      </blockquote>
+      <figcaption>Kasia, Podgórze</figcaption>
+    </figure>
+
+    <figure class="opinion">
+      <blockquote>
+        <p>Super sprawa, oddałem kaktusa na Bronowicach w 2 godziny od dodania.</p>
+      </blockquote>
+      <figcaption>Michał, Kazimierz</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="about" id="o-nas" aria-labelledby="about-title">
+  <div class="about-text">
+    <h2 id="about-title">O nas</h2>
+    <p>Wszystko zaczęło się od fikusa przy kontenerze na krakowskim Kazimierzu. Ktoś go wyniósł razem ze starymi meblami, a wystarczyło mu trochę wody i światła, żeby odżyć. Zauważyliśmy, że takich roślin jest w mieście bardzo dużo.</p>
+    <p>dajdoniczke.pl to inicjatywa krakowian, którzy łączą ludzi z roślinami. Jedni zostawiają je pod blokiem, bo się przeprowadzają, a inni szukają zielonego lokatora do domu. My dajemy im miejsce, gdzie mogą się znaleźć. Bez opłat i bez zbędnych formalności.</p>
+  </div>
+
+  <img class="about-img" src="img/o_nas_plant.png" alt="Opisz tu, co jest na zdjęciu">
+</section>
+
+</main>
   <footer class="site-footer">
   <a href="index.html" class="logo">
     <img src="img/logo_white.png" alt="dajdoniczke.pl – strona główna">

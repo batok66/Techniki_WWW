@@ -17,7 +17,7 @@ body {
 }
 
 h1, h2, h3 {
-  font-family: 'Fraunces', serif;
+  font-family: 'Bricolage Grotesque', serif;
   font-weight: 700;
   color: var(--green);
 }
@@ -96,3 +96,165 @@ h1, h2, h3 {
 }
 .site-footer .logo img { height: 48px; }
 .site-footer p { margin: 0; }
+
+/* ---------- Hero ---------- */
+.hero { padding: 1.5rem 5% 4rem; }
+
+.hero h1 {
+  font-size: 3.2rem;
+  line-height: 1.1;
+  margin-top: -6rem;
+  margin-bottom: 1.2rem;
+}
+
+h1::after {
+  content: "";
+  display: block;
+  width: 70px;
+  height: 4px;
+  background: var(--accent);
+  margin-top: .6rem;
+}
+
+.hero p {
+  font-size: 1.15rem;
+  max-width: 540px;
+}
+.hero-buttons {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+  margin-top: 1.8rem;
+}
+
+.hero-img {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  border-radius: 24px;
+}
+
+/* ---------- Przycisk z obrysem ---------- */
+.btn-outline {
+  color: var(--green);
+  border: 2px solid var(--green);
+  padding: .7rem 1.6rem;
+  border-radius: 30px;
+  font-weight: 700;
+  text-decoration: none;
+  transition: background .2s, color .2s;
+}
+.btn-outline:hover {
+  background: var(--green);
+  color: #fff;
+}
+
+/* ---------- Jak to działa ---------- */
+.how { padding: 2rem 5% 4rem; }
+
+h2::after {
+  content: "";
+  display: block;
+  width: 70px;
+  height: 4px;
+  background: var(--accent);
+  margin-top: .6rem;
+}
+.how h2 { margin-bottom: 2rem; }
+
+.step {
+  height: 100%;
+  background: #fff;
+  border-radius: 20px;
+  padding: 1.8rem;
+  transition: transform .2s, box-shadow .2s;
+}
+.step:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 20px rgba(11, 61, 38, .15);
+}
+.step h3 { font-size: 1.4rem; }
+.step p { margin: 0; }
+
+.step-num {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  background: var(--green);
+  color: #fff;
+  font-weight: 700;
+  margin-bottom: .8rem;
+}
+
+/* ---------- Opinie (Grid) ---------- */
+.opinions {
+  background: var(--sage);
+  padding: 4rem 5%;
+}
+.opinions h2 { margin-bottom: 2rem; }
+
+.opinions-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 1.5rem;
+}
+
+.opinion {
+  background: #fff;
+  border-radius: 20px;
+  padding: 1.8rem;
+  margin: 0;
+  transition: transform .2s, box-shadow .2s;
+}
+.opinion:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 20px rgba(11, 61, 38, .15);
+}
+
+.opinion blockquote { margin: 0; }
+.opinion blockquote::before {
+  content: "“";
+  display: block;
+  font-family: 'Gloock', serif;
+  font-size: 4rem;
+  line-height: .6;
+  height: 1.6rem;
+  color: var(--accent);
+}
+.opinion p { margin-bottom: 1rem; }
+
+.opinion figcaption {
+  font-weight: 700;
+  color: var(--green);
+}
+.opinion figcaption::before { content: "— "; }
+
+/* ---------- Płynne przewijanie do sekcji ---------- */
+html { scroll-behavior: smooth; }
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+}
+
+/* ---------- O nas (Grid) ---------- */
+.about {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 3rem;
+  align-items: center;
+  padding: 4rem 5%;
+  scroll-margin-top: 1rem;
+}
+.about-text p {
+  max-width: 560px;
+  font-size: 1.1rem;
+}
+
+.about-img {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  border-radius: 24px;
+}
