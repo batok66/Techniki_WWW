@@ -1,10 +1,11 @@
 /* ---------- Kolory ---------- */
 :root {
-  --green: #087641;
-  --bg: #EDECE8;
-  --sage: #CFE3D3;
-  --dark: #0B3D26;
-  --accent: #D9603B;
+  --green: #087641;   /* główna zieleń z logo */
+  --bg: #EDECE8;      /* tło strony */
+  --sage: #CFE3D3;    /* jasnozielone tło (nagłówek, opinie) */
+  --dark: #0B3D26;    /* tekst i stopka */
+  --accent: #D9603B;  /* terakota: kreski, cudzysłowy */
+  --white: #FFFFFF;
 }
 
 /* ---------- Podstawy ---------- */
@@ -44,7 +45,9 @@ h1, h2, h3 {
   flex-wrap: wrap;
   gap: .5rem 1rem;
   padding: .8rem 5%;
+  background: var(--dark);
 }
+
 .logo img { height: 64px; }
 
 .nav-list {
@@ -55,7 +58,7 @@ h1, h2, h3 {
   padding: 0;
 }
 .nav-list a {
-  color: var(--dark);
+  color: var(--sage);
   text-decoration: none;
   font-weight: 500;
   padding-bottom: .2rem;
@@ -64,8 +67,19 @@ h1, h2, h3 {
 }
 .nav-list a:hover,
 .nav-list a[aria-current="page"] {
-  color: var(--green);
-  border-bottom-color: var(--green);
+  color: #fff;
+  border-bottom-color: var(--sage);
+}
+
+/*----------- Dodaj roślinkę ------ */
+
+.site-header .btn-main {
+  background: var(--sage);
+  color: var(--dark);
+}
+.site-header .btn-main:hover {
+  background: #fff;
+  color: var(--dark);
 }
 
 /* ---------- Przycisk ---------- */
@@ -86,8 +100,8 @@ h1, h2, h3 {
 
 /* ---------- Stopka (Grid) ---------- */
 .site-footer {
-  background: var(--dark);
-  color: var(--sage);
+  background: var(--sage);
+  color: var(--dark);
   padding: 1.5rem 5%;
   display: grid;
   grid-template-columns: 1fr auto 1fr;
@@ -98,12 +112,12 @@ h1, h2, h3 {
 .site-footer p { margin: 0; }
 
 /* ---------- Hero ---------- */
-.hero { padding: 1.5rem 5% 4rem; }
+.hero { padding: 1.5rem 5% 2rem; }
 
 .hero h1 {
   font-size: 3.2rem;
   line-height: 1.1;
-  margin-top: -6rem;
+  margin-top: 1rem;
   margin-bottom: 1.2rem;
 }
 
@@ -127,9 +141,16 @@ h1::after {
   margin-top: 1.8rem;
 }
 
+.hero-media {
+  position: relative;
+  min-height: 320px;
+}
 .hero-img {
+  margin-top: 1.5rem;
+  margin-bottom: -3rem;
+  inset: 0;
   width: 100%;
-  aspect-ratio: 4 / 3;
+  height: 100%;
   object-fit: cover;
   border-radius: 24px;
 }
@@ -150,7 +171,9 @@ h1::after {
 }
 
 /* ---------- Jak to działa ---------- */
-.how { padding: 2rem 5% 4rem; }
+.how {
+  padding: 2.3rem 5%;
+}
 
 h2::after {
   content: "";
@@ -158,6 +181,7 @@ h2::after {
   width: 70px;
   height: 4px;
   background: var(--accent);
+
   margin-top: .6rem;
 }
 .how h2 { margin-bottom: 2rem; }
@@ -192,7 +216,7 @@ h2::after {
 /* ---------- Opinie (Grid) ---------- */
 .opinions {
   background: var(--sage);
-  padding: 4rem 5%;
+  padding: 2rem 5%;
 }
 .opinions h2 { margin-bottom: 2rem; }
 
@@ -243,8 +267,8 @@ html { scroll-behavior: smooth; }
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
   gap: 3rem;
-  align-items: center;
-  padding: 4rem 5%;
+  align-items: stretch;
+  padding: 2rem 5% 2rem;
   scroll-margin-top: 1rem;
 }
 .about-text p {
@@ -253,8 +277,14 @@ html { scroll-behavior: smooth; }
 }
 
 .about-img {
+  position: relative;
+  min-height: 320px;
+}
+.about-img img {
+
+  inset: 0;
   width: 100%;
-  aspect-ratio: 4 / 3;
+  height: 100%;
   object-fit: cover;
   border-radius: 24px;
 }
