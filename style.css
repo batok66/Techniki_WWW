@@ -723,3 +723,70 @@ main p a:hover { color: var(--accent); }
   align-self: flex-start;
   margin-top: auto;
 }
+
+/* ---------- Responsywność: tablet i telefon ---------- */
+@media (max-width: 768px) {
+
+  /* Nagłówek: logo i przycisk w pierwszym rzędzie, menu pod spodem */
+  .logo img { height: 48px; }
+  .site-header nav {
+    order: 3;
+    width: 100%;
+  }
+  .nav-list {
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: .5rem 1.2rem;
+  }
+  .site-header .btn-main {
+    padding: .5rem 1.1rem;
+    font-size: .95rem;
+  }
+
+  /* Mniejsze nagłówki */
+  .hero h1 { font-size: 2.2rem; }
+  .form-page h1,
+  .listings-page h1 { font-size: 2rem; }
+
+  /* Hero: zdjęcie bez ujemnego marginesu, żeby nie nachodziło na sekcję niżej */
+  .hero-img {
+    margin-top: 0;
+    margin-bottom: 0;
+  }
+
+  /* Formularz: mniej wolnego miejsca w karcie */
+  .form-card { padding: 1.25rem; }
+
+  /* Stopka: jedna kolumna, wyśrodkowana */
+  .site-footer {
+    grid-template-columns: 1fr;
+    justify-items: center;
+    text-align: center;
+  }
+}
+
+@media (max-width: 576px) {
+  .logo img { height: 34px; }
+  .site-header .btn-main {
+    padding: .4rem .9rem;
+    font-size: .85rem;
+  }
+  .nav-list {
+    gap: .3rem .8rem;
+    font-size: .85rem;
+  }
+
+  /* reszta reguł w tym bloku zostaje bez zmian */
+  .filters-count {
+    margin-left: 0;
+    width: 100%;
+  }
+  .faq summary { padding: 1rem 1.1rem; }
+  .faq details p { padding: 0 1.1rem 1.1rem; }
+}
+
+@media (max-width: 992px) {
+  .form-img {
+    display: none;
+  }
+}
